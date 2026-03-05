@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Subscription Membership Engine</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Subscription Based Membership Engine</h1>
+
+<div class="box">
+<h2>Login</h2>
+<input type="text" id="username" placeholder="Enter Username">
+<input type="password" id="password" placeholder="Enter Password">
+<button onclick="login()">Login</button>
+</div>
+
+<div class="box">
+<h2>Select Membership Plan</h2>
+<button onclick="subscribe('Basic')">Basic</button>
+<button onclick="subscribe('Premium')">Premium</button>
+<button onclick="subscribe('Enterprise')">Enterprise</button>
+</div>
+
+<div class="box">
+<h2>Output</h2>
+<p id="result"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
